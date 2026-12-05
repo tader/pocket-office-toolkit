@@ -507,6 +507,7 @@ internal object LocaleCatalog {
   "Reacties bekijken" to R.string.locale_485,
   "Feedbacksprints" to R.string.locale_486,
   "Niet alle namen zijn beschikbaar" to R.string.locale_487,
-  "%1\$d bekend" to R.string.locale_488
+  "%1\$d bekend" to R.string.locale_488,
+  "Appwinkel" to R.string.locale_489
  )
 }

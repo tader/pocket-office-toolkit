@@ -36,7 +36,9 @@ def outputs():
             lines.append(f' <string name="locale_{n}"{extra}>{value}</string>')
         lines.append('</resources>')
         result[TOOLKIT / 'src/main/res' / folder / 'locale.xml'] = '\n'.join(lines) + '\n'
-    entries = ',\n'.join('  ' + json.dumps(source, ensure_ascii=False).replace('$', '\\$') + ' to R.string.locale_' + str(n) for n, (source, _) in enumerate(items))
+    aliases = [line.split('\t') for line in (HERE / 'aliases.tsv').read_text().splitlines() if line and not line.startswith('#')]
+    named = ''.join('  ' + json.dumps(source, ensure_ascii=False).replace('$', '\\$') + ' to R.string.' + resource + ',\n' for source, resource in aliases)
+    entries = named + ',\n'.join('  ' + json.dumps(source, ensure_ascii=False).replace('$', '\\$') + ' to R.string.locale_' + str(n) for n, (source, _) in enumerate(items))
     result[TOOLKIT / 'src/main/java/nl/tader/toolkit/LocaleCatalog.kt'] = 'package nl.tader.toolkit\n\n/** Explicit UI-owned source phrases. Never applied to document/message text. */\ninternal object LocaleCatalog {\n val ids=mapOf(\n' + entries + '\n )\n}\n'
     return result
 
