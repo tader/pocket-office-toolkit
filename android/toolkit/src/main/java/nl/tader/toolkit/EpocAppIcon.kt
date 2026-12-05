@@ -68,6 +68,12 @@ class EpocAppIcon(context:Context,private val name:String):View(context){
     paint.strokeWidth=2.4f;paint.style=Paint.Style.STROKE;paint.strokeCap=Paint.Cap.ROUND;paint.strokeJoin=Paint.Join.ROUND
     canvas.drawPath(Path().apply{moveTo(18f,30f);lineTo(27f,37.5f);lineTo(18f,45f)},paint);canvas.drawLine(32f,46f,46f,46f,paint)
    }
+   "FreeCell"->{
+    canvas.save();canvas.rotate(-12f,31f,33f);polygon(12f,10f,47f,10f,47f,56f,12f,56f);canvas.restore()
+    polygon(31f,10f,66f,10f,66f,56f,31f,56f)
+    paint.style=Paint.Style.FILL;paint.color=EpocTheme().ink;paint.textSize=13f;paint.typeface=Typeface.DEFAULT_BOLD
+    canvas.drawText("A",36f,25f,paint);canvas.drawText("♠",44f,45f,paint);paint.typeface=Typeface.DEFAULT
+   }
    "Mijnenveger"->{
     // Field in the Agenda family: a 4×3 board, covered cells in the selection fill, an opened corner with a
     // "1" and a pennant flag on one covered cell, and a round mine with short spokes breaking the frame.

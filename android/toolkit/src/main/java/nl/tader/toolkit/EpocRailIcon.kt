@@ -59,6 +59,12 @@ internal class EpocRailIcon(private val label:String):Drawable(){
    "Nieuwe host","New host"->{box(5f,7f,29f,17f);box(5f,21f,29f,31f);p.style=Paint.Style.FILL;c.drawCircle(10f,12f,1.3f,p);c.drawCircle(10f,26f,1.3f,p);p.style=Paint.Style.STROKE;line(15f,12f,24f,12f);line(15f,26f,24f,26f);line(32f,24f,32f,38f);line(25f,31f,39f,31f)}
    "Bewerken","Edit"->{val path=Path().apply{moveTo(7f,33f);lineTo(9f,25f);lineTo(26f,8f);lineTo(32f,14f);lineTo(15f,31f);close()};p.style=Paint.Style.FILL;p.color=UiStyle.current().selection;c.drawPath(path,p);p.style=Paint.Style.STROKE;p.color=EpocTheme().ink;c.drawPath(path,p);line(23f,11f,29f,17f);line(9f,25f,15f,31f)}
    "Publieke sleutel kopiëren","Copy public key"->{c.drawCircle(11f,24f,6f,p);line(17f,24f,34f,24f);line(30f,24f,30f,30f);line(25f,24f,25f,28f);box(21f,4f,30f,13f);p.style=Paint.Style.FILL;p.color=UiStyle.current().selection;c.drawRect(25f,8f,34f,17f,p);p.style=Paint.Style.STROKE;p.color=EpocTheme().ink;box(25f,8f,34f,17f)}
+   "Hint"->{
+    c.drawArc(RectF(9f,3f,31f,27f),180f,360f,false,p);line(9f,15f,14f,29f);line(31f,15f,26f,29f);line(14f,29f,26f,29f);line(15f,33f,25f,33f);line(17f,37f,23f,37f)
+   }
+   "Ongedaan maken","Undo"->{
+    val path=Path().apply{moveTo(7f,15f);cubicTo(32f,5f,41f,30f,21f,33f)};c.drawPath(path,p);line(7f,15f,8f,5f);line(7f,15f,18f,18f)
+   }
    else->page()
   }
   c.restoreToCount(layer);c.restore()
