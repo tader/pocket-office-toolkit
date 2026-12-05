@@ -1,0 +1,6 @@
+<resources>
+ <plurals name="email_cached"><item quantity="one">Local cache · %d message</item><item quantity="other">Local cache · %d messages</item></plurals>
+ <plurals name="email_synced"><item quantity="one">Synchronized · %d message</item><item quantity="other">Synchronized · %d messages</item></plurals>
+ <plurals name="chat_directory"><item quantity="one">%d conversation</item><item quantity="other">%d conversations</item></plurals>
+ <plurals name="pairing_pending"><item quantity="one">There is %d queued or uncertain chat message. Check it on the original server first. The connection remains unchanged.</item><item quantity="other">There are %d queued or uncertain chat messages. Check them on the original server first. The connection remains unchanged.</item></plurals>
+</resources>

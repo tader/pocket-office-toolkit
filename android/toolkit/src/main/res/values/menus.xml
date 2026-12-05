@@ -1,0 +1,16 @@
+<resources>
+  <string name="menu_more">Meer</string>
+  <string name="menu_list">Lijst</string>
+  <string name="menu_remaining_0">Vermelding</string>
+  <string name="menu_remaining_1">Overdracht</string>
+  <string name="menu_remaining_2">Navigeren</string>
+  <string name="menu_remaining_3">Bladwijzers</string>
+  <string name="menu_remaining_4">Hosts</string>
+  <string name="menu_remaining_5">Opnemen</string>
+  <string name="menu_remaining_6">Afspelen</string>
+  <string name="menu_remaining_7">Antwoord aan</string>
+  <string name="menu_remaining_8">Toets sturen</string>
+  <string name="menu_remaining_9">Moeilijkheid</string>
+  <string name="menu_remaining_10">Niveau kiezen…</string>
+  <string name="menu_remaining_11">Cursor 30 minuten later</string>
+<string name="agenda_busy">Bezettingsweergave</string><string name="agenda_year">Jaarplanner</string><string name="agenda_busy_preferences">Bezettingsweergave…</string></resources>

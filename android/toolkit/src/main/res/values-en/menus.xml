@@ -1,0 +1,16 @@
+<resources>
+  <string name="menu_more">More</string>
+  <string name="menu_list">List</string>
+  <string name="menu_remaining_0">Entry</string>
+  <string name="menu_remaining_1">Transfer</string>
+  <string name="menu_remaining_2">Navigate</string>
+  <string name="menu_remaining_3">Bookmarks</string>
+  <string name="menu_remaining_4">Hosts</string>
+  <string name="menu_remaining_5">Record</string>
+  <string name="menu_remaining_6">Play</string>
+  <string name="menu_remaining_7">Reply to</string>
+  <string name="menu_remaining_8">Send key</string>
+  <string name="menu_remaining_9">Skill level</string>
+  <string name="menu_remaining_10">Choose skill level…</string>
+  <string name="menu_remaining_11">Cursor 30 minutes later</string>
+<string name="agenda_busy">Busy view</string><string name="agenda_year">Year planner</string><string name="agenda_busy_preferences">Busy view preferences…</string></resources>

@@ -1,0 +1,17 @@
+<resources>
+ <string name="feedback_resume_title">Unsent Feedback draft</string>
+ <string name="feedback_resume_message">Resume the saved draft or discard it. Nothing is submitted automatically.</string>
+ <string name="feedback_resume">Resume draft</string>
+ <string name="feedback_discard">Discard draft</string>
+ <string name="feedback_keep_draft">Keep draft (Esc)</string>
+ <string name="feedback_running">Processing</string>
+ <string name="feedback_idle">Up to date</string>
+ <string name="feedback_auth">Queued: check device token</string>
+ <string name="feedback_unsupported">Queued: server upgrade required</string>
+ <string name="feedback_offline">Queued: offline</string>
+ <string name="feedback_backoff">Queued: retry waiting</string>
+ <string name="feedback_processing">Queued: processing failed</string>
+ <string name="feedback_unconfigured">Queued: configure server</string>
+ <string name="feedback_waiting">Queued; retried on sync or a network job</string>
+ <string name="feedback_status">Feedback queued: %1$d · %2$s\nLast attempt: %3$s\nLast success: %4$s\n%5$s\nNext eligible retry (network job timing varies): %6$s · attempts: %7$d</string>
+</resources>

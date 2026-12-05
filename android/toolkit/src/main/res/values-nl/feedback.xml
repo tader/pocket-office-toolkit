@@ -1,0 +1,17 @@
+<resources>
+ <string name="feedback_resume_title">Niet-ingediend feedbackconcept</string>
+ <string name="feedback_resume_message">Hervat het bewaarde concept of verwijder het. Er wordt niets automatisch ingediend.</string>
+ <string name="feedback_resume">Concept hervatten</string>
+ <string name="feedback_discard">Concept verwijderen</string>
+ <string name="feedback_keep_draft">Concept bewaren (Esc)</string>
+ <string name="feedback_running">Wordt verwerkt</string>
+ <string name="feedback_idle">Bijgewerkt</string>
+ <string name="feedback_auth">In wachtrij: controleer apparaattoken</string>
+ <string name="feedback_unsupported">In wachtrij: serverupdate vereist</string>
+ <string name="feedback_offline">In wachtrij: offline</string>
+ <string name="feedback_backoff">In wachtrij: wacht op nieuwe poging</string>
+ <string name="feedback_processing">In wachtrij: verwerking mislukt</string>
+ <string name="feedback_unconfigured">In wachtrij: stel server in</string>
+ <string name="feedback_waiting">In wachtrij; nieuwe poging bij sync of netwerktaak</string>
+ <string name="feedback_status">Feedback wachtend: %1$d · %2$s\nLaatste poging: %3$s\nLaatste succes: %4$s\n%5$s\nNieuwe poging mogelijk vanaf (netwerktaak kan later starten): %6$s · pogingen: %7$d</string>
+</resources>

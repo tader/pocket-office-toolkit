@@ -1,0 +1,21 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
+let source=fs.readFileSync('previews/app.js','utf8');
+// Run the actual pure functions, excluding UI initialization and event registration.
+let context=vm.createContext({Date,Set,Number,String,Math,Function});
+let dateFns=source.slice(source.indexOf('const iso='),source.indexOf('const fmt='));
+let valueFn=source.slice(source.indexOf('function value('),source.indexOf('function render('));
+let entriesFn=source.slice(source.indexOf('function entriesFor('),source.indexOf('function entryHTML('));
+vm.runInContext(dateFns+'\nlet data={cells:{},entries:[]};\n'+valueFn+'\n'+entriesFn,context);
+const evalCode=s=>vm.runInContext(s,context);
+assert.equal(evalCode("monday('2026-11-01')"),'2026-10-26');
+assert.equal(evalCode("add('2024-02-28',1)"),'2024-02-29');
+evalCode("data.cells={B3:'120',B4:'45',B5:'30',B7:'=SUM(B3:B5)',C1:'=B7*2'}");
+assert.equal(evalCode("value('B7')"),195);assert.equal(evalCode("value('C1')"),390);
+evalCode("data.cells.A1='=A2';data.cells.A2='=A1'");assert.equal(evalCode("value('A1')"),'#CYCLUS');
+evalCode("data.cells.F1='=1/0'");assert.equal(evalCode("value('F1')"),'#GETAL');
+evalCode("data.cells.F1='=alert(1)'");assert.equal(evalCode("value('F1')"),'#FORMULE');
+evalCode("data.entries=[{id:'task',type:'task',day:add(today,-2),done:false},{id:'span',type:'event',day:add(today,-1),end:add(today,1)}]");
+assert.equal(evalCode('entriesFor(today).length'),2);
+assert.equal(evalCode("entriesFor(add(today,-2))[0].id"),'task');
+evalCode('data.entries[0].done=true');assert.equal(evalCode('entriesFor(today).length'),1);
+console.log('PASS: date boundaries, formulas, cycles, invalid formulas, overdue projection, completion, multi-day events');

@@ -1,0 +1,8 @@
+Pocket Office — UI-voorstellen
+
+Open directions/index.html in je browser om de zes interactieve richtingen te vergelijken.
+Open directions/overview.html om alle zes agenda's tegelijk te zien.
+Open index.html voor de ongewijzigde oorspronkelijke preview.
+
+Geen installatie, build of internet nodig. Alle gegevens zijn ontwerpvoorbeelden.
+Meer uitleg: directions/README.md.

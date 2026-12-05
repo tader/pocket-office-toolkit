@@ -1,0 +1,473 @@
+# Source	Dutch	English
+Agenda weekboek	Agenda weekboek	Agenda week book
+Agenda dagboek	Agenda dagboek	Agenda day book
+Agenda-opdracht	Agenda-opdracht	Calendar command
+Agenda-opdrachten	Agenda-opdrachten	Calendar commands
+Android-app zoeken	Android-app zoeken	Find Android app
+Android-apps	Android-apps	Android apps
+Antwoord in thread	Antwoord in thread	Reply in thread
+Bericht…	Bericht…	Message…
+Bewaar concept	Bewaar concept	Keep draft
+Bewaarde conflicten	Bewaarde conflicten	Saved conflicts
+Bij aanbieder verwijderen?	Bij aanbieder verwijderen?	Delete from provider?
+Chat berichten	Chat berichten	Chat messages
+Chat invoer	Chat invoer	Chat input
+Chat zijpaneel	Chat zijpaneel	Chat sidebar
+Collecties	Collecties	Collections
+Conflict oplossen	Conflict oplossen	Resolve conflict
+Conflict vergelijken	Conflict vergelijken	Compare conflict
+Conflicten	Conflicten	Conflicts
+Controleer de server voordat je verbindt. Verhuizen kan alleen binnen dezelfde dataset.	Controleer de server voordat je verbindt. Verhuizen kan alleen binnen dezelfde dataset.	Check the server before connecting. Moving is only supported within the same dataset.
+De huidige revisie wordt gecontroleerd. Bestaande conflict-kopieën blijven bewaard.	De huidige revisie wordt gecontroleerd. Bestaande conflict-kopieën blijven bewaard.	The current revision will be checked. Existing conflict copies are kept.
+Deze keuze toepassen?	Deze keuze toepassen?	Apply this choice?
+Dubbele tijd bij wintertijd	Dubbele tijd bij wintertijd	Repeated time at the end of daylight saving time
+Email · Account	Email · Account	Email · Account
+Email · Map	Email · Map	Email · Folder
+Exacte ontvanger / sessie…	Exacte ontvanger / sessie…	Exact recipient / session…
+Ga naar cel	Ga naar cel	Go to cell
+Ga naar cel (A1–Z100)	Ga naar cel (A1–Z100)	Go to cell (A1–Z100)
+Gebruik A1 t/m Z100	Gebruik A1 t/m Z100	Use A1 through Z100
+Gebruik dd-MM-yyyy of yyyy-MM-dd	Gebruik dd-MM-yyyy of yyyy-MM-dd	Use dd-MM-yyyy or yyyy-MM-dd
+Gebruik uu:mm; duur groter dan nul	Gebruik uu:mm; duur groter dan nul	Use hh:mm; duration must be greater than zero
+Geen lokale Office-conflicten. Gekoppelde agenda-opdrachten bekijk je in Agenda; serverconflicten staan ook in de webinterface.	Geen lokale Office-conflicten. Gekoppelde agenda-opdrachten bekijk je in Agenda; serverconflicten staan ook in de webinterface.	No local Office conflicts. View linked calendar commands in Agenda; server conflicts are also available in the web interface.
+Geen wachtende opdrachten of meldingen.	Geen wachtende opdrachten of meldingen.	No pending commands or notices.
+Gespreksresultaten	Gespreksresultaten	Conversation results
+Geïmporteerde afspraak	Geïmporteerde afspraak	Imported appointment
+Itemnaam	Itemnaam	Item name
+Kalender	Kalender	Calendar
+Kalenders	Kalenders	Calendars
+Kalenderset verwijderen?	Kalenderset verwijderen?	Delete calendar set?
+Kalendersets beheren	Kalendersets beheren	Manage calendar sets
+Kalendersets…	Kalendersets…	Calendar sets…
+Kalenders…	Kalenders…	Calendars…
+Keuze…	Keuze…	Choose…
+Lijst bijwerken	Lijst bijwerken	Update list
+Markeer ongelezen	Markeer ongelezen	Mark unread
+Naam kalenderset	Naam kalenderset	Calendar set name
+Opnieuw bewerken	Opnieuw bewerken	Edit again
+Oudere berichten laden	Oudere berichten laden	Load older messages
+Recente bestanden	Recente bestanden	Recent files
+Server URL	Server URL	Server URL
+Server controleren	Server controleren	Check server
+Server niet ingesteld	Server niet ingesteld	Server not configured
+Synchronisatie	Synchronisatie	Synchronization
+Synchronisatiestatus	Synchronisatiestatus	Sync status
+System bestanden	System bestanden	System files
+Taken blijven lokaal	Taken blijven lokaal	Tasks stay local
+Terug naar gesprek	Terug naar gesprek	Back to conversation
+Thread beantwoorden…	Thread beantwoorden…	Reply in thread…
+Uitgaand · geen automatische herverzending	Uitgaand · geen automatische herverzending	Outbox · no automatic resend
+Verbinden met deze dataset?	Verbinden met deze dataset?	Connect to this dataset?
+Versturen	Versturen	Send
+Verwijderen…	Verwijderen…	Delete…
+Vul geldige e-mailadressen in	Vul geldige e-mailadressen in	Enter valid email addresses
+Word tekst	Word tekst	Word text
+Zichtbare kalenders	Zichtbare kalenders	Visible calendars
+Zoek een Android-app	Zoek een Android-app	Find an Android app
+Zoek gesprekken	Zoek gesprekken	Search conversations
+Zoom 100%	Zoom 100%	Zoom 100%
+↑/↓ kiezen · Enter openen	↑/↓ kiezen · Enter openen	↑/↓ select · Enter open
+Alleen de snelkoppeling wordt verwijderd. De app blijft beschikbaar.	Alleen de snelkoppeling wordt verwijderd. De app blijft beschikbaar.	Only the shortcut will be removed. The app remains available.
+Alleen een lege map kan worden verwijderd.	Alleen een lege map kan worden verwijderd.	Only an empty folder can be deleted.
+Apps konden niet worden geladen	Apps konden niet worden geladen	Could not load apps
+Deze Android-app is niet meer beschikbaar. Je kunt de snelkoppeling verwijderen en opnieuw toevoegen.	Deze Android-app is niet meer beschikbaar. Je kunt de snelkoppeling verwijderen en opnieuw toevoegen.	This Android app is no longer available. Remove and add its shortcut again.
+Deze agenda heeft een vaste naam.	Deze agenda heeft een vaste naam.	This calendar has a fixed name.
+Deze map is leeg	Deze map is leeg	This folder is empty
+Documenten	Documenten	Documents
+Het document en de inhoud worden definitief verwijderd.	Het document en de inhoud worden definitief verwijderd.	The document and its contents will be permanently deleted.
+%1$s verwijderen?	%1$s verwijderen?	Delete %1$s?
+Verplaats %1$s	Verplaats %1$s	Move %1$s
+System-item: %1$s	System-item: %1$s	System item: %1$s
+Beide versies bewaard: conflict lokaal	Beide versies bewaard: conflict lokaal	Both versions kept: local conflict
+Nieuw document	Nieuw document	New document
+Nieuw werkblad	Nieuw werkblad	New worksheet
+Selecteer een cel onder de getallen die je wilt optellen.	Selecteer een cel onder de getallen die je wilt optellen.	Select a cell below the numbers you want to sum.
+Sheet-raster, %1$s, %2$s	Sheet-raster, %1$s, %2$s	Sheet grid, %1$s, %2$s
+Onderstrepen	Onderstrepen	Underline
+Alle	Alle	All
+Alleen deze server	Alleen deze server	This server only
+Begin: %1$s	Begin: %1$s	Start: %1$s
+Einde: %1$s	Einde: %1$s	End: %1$s
+Locatie: %1$s	Locatie: %1$s	Location: %1$s
+Bevestigd	Bevestigd	Confirmed
+Bewerken / hernoemen	Bewerken / hernoemen	Edit / rename
+Conflict	Conflict	Conflict
+De duur moet groter zijn dan nul	De duur moet groter zijn dan nul	Duration must be greater than zero
+De oorspronkelijke afspraak is verwijderd. Maak zo nodig een nieuwe afspraak.	De oorspronkelijke afspraak is verwijderd. Maak zo nodig een nieuwe afspraak.	The original appointment was deleted. Create a new appointment if needed.
+Dit tijdstip bestaat niet door de overgang naar zomertijd	Dit tijdstip bestaat niet door de overgang naar zomertijd	This time does not exist because daylight saving time starts here
+Eerste voorkomen	Eerste voorkomen	First occurrence
+Geen velden gewijzigd	Geen velden gewijzigd	No fields changed
+Gekoppelde agenda	Gekoppelde agenda	Linked calendar
+Kalenderbron is niet meer beschikbaar	Kalenderbron is niet meer beschikbaar	Calendar source is no longer available
+Kalenders selecteren…	Kalenders selecteren…	Select calendars…
+Lokale agenda	Lokale agenda	Local calendar
+Niet beschikbaar · %1$s	Niet beschikbaar · %1$s	Unavailable · %1$s
+Niet uitgevoerd	Niet uitgevoerd	Not performed
+Nieuwe set…	Nieuwe set…	New set…
+Ongeldig tijdstip	Ongeldig tijdstip	Invalid time
+Schakel eerst schrijfrechten voor deze kalender in.	Schakel eerst schrijfrechten voor deze kalender in.	Enable write access for this calendar first.
+Schrijven is niet toegestaan voor deze kalender.	Schrijven is niet toegestaan voor deze kalender.	Writing is not allowed for this calendar.
+Selectie	Selectie	Selection
+Set niet beschikbaar	Set niet beschikbaar	Set unavailable
+Tijdstip niet beschikbaar	Tijdstip niet beschikbaar	Time unavailable
+Tweede voorkomen	Tweede voorkomen	Second occurrence
+Uitkomst onzeker	Uitkomst onzeker	Outcome unknown
+Vul een setnaam in	Vul een setnaam in	Enter a set name
+Wacht op bevestiging	Wacht op bevestiging	Awaiting confirmation
+Wacht op sync	Wacht op sync	Waiting for sync
+Wintertijd	Wintertijd	End of daylight saving time
+Wordt verstuurd	Wordt verstuurd	Sending
+Afspraak verwijderen	Afspraak verwijderen	Delete appointment
+Afspraaktekst	Afspraaktekst	Appointment text
+Agenda weekboek, %1$s, %2$s	Agenda weekboek, %1$s, %2$s	Agenda week book, %1$s, %2$s
+Agenda dagboek, %1$s, %2$s	Agenda dagboek, %1$s, %2$s	Agenda day book, %1$s, %2$s
+nieuwe hele-dagafspraak	nieuwe hele-dagafspraak	new all-day appointment
+Nieuwe dagafspraak — %1$s	Nieuwe dagafspraak — %1$s	New appointment — %1$s
+Dagafspraak bewerken — %1$s	Dagafspraak bewerken — %1$s	Edit appointment — %1$s
+Week %1$d	Week %1$d	Week %1$d
+%1$s (hele dag)	%1$s (hele dag)	%1$s (all day)
+Controleer de oorspronkelijke agenda. Deze opdracht wordt niet automatisch opnieuw verstuurd.	Controleer de oorspronkelijke agenda. Deze opdracht wordt niet automatisch opnieuw verstuurd.	Check the original calendar. This command will not be resent automatically.
+De afspraak is intussen gewijzigd. Bekijk de huidige afspraak voordat je opnieuw bewerkt.	De afspraak is intussen gewijzigd. Bekijk de huidige afspraak voordat je opnieuw bewerkt.	The appointment has changed. Review the current appointment before editing again.
+De wijziging is niet uitgevoerd. Controleer de kalender en schrijfrechten.	De wijziging is niet uitgevoerd. Controleer de kalender en schrijfrechten.	The change was not performed. Check the calendar and write access.
+Huidige afspraak:	Huidige afspraak:	Current appointment:
+Jouw wijziging:	Jouw wijziging:	Your change:
+Deze kalender is alleen-lezen. Doorstrepen/herstellen kan met Spatie.	Deze kalender is alleen-lezen. Doorstrepen/herstellen kan met Spatie.	This calendar is read-only. Use Space to mark or restore an appointment.
+%1$d min.	%1$d min.	%1$d min.
+Chat tabs %1$s	Chat tabs %1$s	Chat tabs %1$s
+Aan: %1$s	Aan: %1$s	To: %1$s
+Van: %1$s	Van: %1$s	From: %1$s
+ · Thread %1$s	 · Thread %1$s	 · Thread %1$s
+Bijwerken gepauzeerd; opgeslagen gesprekken blijven beschikbaar.	Bijwerken gepauzeerd; opgeslagen gesprekken blijven beschikbaar.	Updates paused; saved conversations remain available.
+Chatvoorkeuren horen bij een andere server; migratie vereist.	Chatvoorkeuren horen bij een andere server; migratie vereist.	Chat preferences belong to a different server; migration is required.
+Deze bron biedt voor de geladen berichten geen threads aan.	Deze bron biedt voor de geladen berichten geen threads aan.	This source does not provide threads for the loaded messages.
+Dit gesprek is geen agentsessie.	Dit gesprek is geen agentsessie.	This conversation is not an agent session.
+Door dienst geaccepteerd	Door dienst geaccepteerd	Accepted by service
+Een bron kon niet volledig worden bijgewerkt; opgeslagen gesprekken blijven beschikbaar.	Een bron kon niet volledig worden bijgewerkt; opgeslagen gesprekken blijven beschikbaar.	A source could not be fully updated; saved conversations remain available.
+Er zijn nog geen bronnen ingesteld op de server.	Er zijn nog geen bronnen ingesteld op de server.	No sources are configured on the server yet.
+Geen oudere berichten beschikbaar bij deze bron.	Geen oudere berichten beschikbaar bij deze bron.	No older messages are available from this source.
+Gesprek hoort bij een andere bron	Gesprek hoort bij een andere bron	Conversation belongs to a different source
+Gesprekslijst bijwerken…	Gesprekslijst bijwerken…	Updating conversation list…
+Gesprekslijst niet bijgewerkt: %1$s	Gesprekslijst niet bijgewerkt: %1$s	Conversation list not updated: %1$s
+Gesprekslijst onvolledig: ongeldig serverantwoord.	Gesprekslijst onvolledig: ongeldig serverantwoord.	Conversation list incomplete: invalid server response.
+Herhaalde of ongeldige vervolgpaginacursor	Herhaalde of ongeldige vervolgpaginacursor	Repeated or invalid continuation cursor
+Inkomend bericht	Inkomend bericht	Incoming message
+Kies een gesprek via Ctrl+K	Kies een gesprek via Ctrl+K	Choose a conversation with Ctrl+K
+Lokale opslag	Lokale opslag	Local storage
+Metadata sync	Metadata sync	Metadata sync
+Niet verstuurd; controleer de bron en schrijfrechten	Niet verstuurd; controleer de bron en schrijfrechten	Not sent; check the source and write access
+Onbekende verzendstatus	Onbekende verzendstatus	Unknown send status
+Ongeldige gesprekspagina	Ongeldige gesprekspagina	Invalid conversation page
+Ongeldige server	Ongeldige server	Invalid server
+Ongeldige vervolgpaginacursor	Ongeldige vervolgpaginacursor	Invalid continuation cursor
+Open een gesprek via Nieuw, of kies een gesprek met Ctrl+K. Gesprekken van alle bronnen verschijnen hier.	Open een gesprek via Nieuw, of kies een gesprek met Ctrl+K. Gesprekken van alle bronnen verschijnen hier.	Open a conversation with New, or choose one with Ctrl+K. Conversations from all sources appear here.
+Stuur	Stuur	Send
+Te veel gesprekspagina’s; lijst is nog onvolledig	Te veel gesprekspagina’s; lijst is nog onvolledig	Too many conversation pages; the list is still incomplete
+Uitgaand bericht	Uitgaand bericht	Outgoing message
+Verbind met je eigen server via Extra → Server instellen. Gesprekken van alle bronnen verschijnen hier.	Verbind met je eigen server via Extra → Server instellen. Gesprekken van alle bronnen verschijnen hier.	Connect to your server through Tools → Server setup. Conversations from all sources appear here.
+Verbinding mislukt	Verbinding mislukt	Connection failed
+Versturen is niet toegestaan voor deze bron.	Versturen is niet toegestaan voor deze bron.	Sending is not allowed for this source.
+Verstuurd	Verstuurd	Sent
+Verzendbewijs hoort bij een ander bericht	Verzendbewijs hoort bij een ander bericht	Send receipt belongs to a different message
+Verzending onzeker — controleer de bron; wordt niet opnieuw verzonden	Verzending onzeker — controleer de bron; wordt niet opnieuw verzonden	Send outcome unknown — check the source; it will not be resent
+Vul het apparaattoken in	Vul het apparaattoken in	Enter the device token
+Wacht op verbinding	Wacht op verbinding	Waiting for connection
+[Bericht afgeschermd]	[Bericht afgeschermd]	[Message hidden]
+[Bericht niet beschikbaar]	[Bericht niet beschikbaar]	[Message unavailable]
+[Bericht verwijderd]	[Bericht verwijderd]	[Message deleted]
+★ Vast	★ Vast	★ Pinned
+Gespreks-ID: %1$s	Gespreks-ID: %1$s	Conversation ID: %1$s
+%1$s · offline	%1$s · offline	%1$s · offline
+Account/server gewijzigd; concept bewaard	Account/server gewijzigd; concept bewaard	Account/server changed; draft saved
+Accountlijst gewijzigd; kies het account opnieuw.	Accountlijst gewijzigd; kies het account opnieuw.	Account list changed; choose the account again.
+Accounts	Accounts	Accounts
+Accounts…	Accounts…	Accounts…
+Accounts synchroniseren…	Accounts synchroniseren…	Synchronizing accounts…
+Actie geaccepteerd	Actie geaccepteerd	Action accepted
+Actie geweigerd: %1$s	Actie geweigerd: %1$s	Action rejected: %1$s
+Antwoord	Antwoord	Reply
+Beantwoorden	Beantwoorden	Reply
+Beantwoorden · Ctrl+Enter verstuurt	Beantwoorden · Ctrl+Enter verstuurt	Reply · Ctrl+Enter sends
+Bericht	Bericht	Message
+Dit concept heeft al een onzekere verzendactie. Controleer eerst Uitgaand; niet opnieuw verstuurd.	Dit concept heeft al een onzekere verzendactie. Controleer eerst Uitgaand; niet opnieuw verstuurd.	This draft already has an unknown send outcome. Check Outbox first; it was not resent.
+Geen Email v1-account beschikbaar in Switchboard	Geen Email v1-account beschikbaar in Switchboard	No Email v1 account is available in Switchboard
+Geen oudere pagina beschikbaar	Geen oudere pagina beschikbaar	No older page available
+Gelezen / ongelezen	Gelezen / ongelezen	Read / unread
+Inhoud niet beschikbaar	Inhoud niet beschikbaar	Content unavailable
+Lokaal bewaren mislukt; niet verzonden: %1$s	Lokaal bewaren mislukt; niet verzonden: %1$s	Local save failed; not sent: %1$s
+Mappen	Mappen	Folders
+Mappen…	Mappen…	Folders…
+Mappenlijst gedeeltelijk: ongeldige of te lange paginering	Mappenlijst gedeeltelijk: ongeldige of te lange paginering	Folder list incomplete: invalid or excessive pagination
+Mappenlijst gewijzigd; kies de map opnieuw.	Mappenlijst gewijzigd; kies de map opnieuw.	Folder list changed; choose the folder again.
+Nieuw bericht	Nieuw bericht	New message
+Nieuw bericht · Ctrl+Enter verstuurt	Nieuw bericht · Ctrl+Enter verstuurt	New message · Ctrl+Enter sends
+Offline / fout: %1$s · lokale inhoud blijft beschikbaar	Offline / fout: %1$s · lokale inhoud blijft beschikbaar	Offline / error: %1$s · local content remains available
+Onderwerp	Onderwerp	Subject
+Oudere berichten	Oudere berichten	Older messages
+Selecteer eerst een bericht	Selecteer eerst een bericht	Select a message first
+Server gewijzigd; actie niet verzonden	Server gewijzigd; actie niet verzonden	Server changed; action not sent
+Server gewijzigd; open Email opnieuw.	Server gewijzigd; open Email opnieuw.	Server changed; reopen Email.
+Stel eerst de server in via Extra → Server instellen.	Stel eerst de server in via Extra → Server instellen.	Set up the server first through Tools → Server setup.
+Uitgaand	Uitgaand	Outbox
+Uitkomst onzeker · %1$s · controleer Uitgaand; niet opnieuw verstuurd.	Uitkomst onzeker · %1$s · controleer Uitgaand; niet opnieuw verstuurd.	Outcome unknown · %1$s · check Outbox; it was not resent.
+Uitkomst onzeker; controleer Uitgaand. Niet opnieuw verstuurd.	Uitkomst onzeker; controleer Uitgaand. Niet opnieuw verstuurd.	Outcome unknown; check Outbox. It was not resent.
+Uitkomst: %1$s	Uitkomst: %1$s	Outcome: %1$s
+Versturen is niet toegestaan voor dit account	Versturen is niet toegestaan voor dit account	Sending is not allowed for this account
+Deze actie is niet toegestaan voor dit account	Deze actie is niet toegestaan voor dit account	This action is not allowed for this account
+Aan (komma-gescheiden)	Aan (komma-gescheiden)	To (comma-separated)
+(geen onderwerp)	(geen onderwerp)	(no subject)
+Wacht op de huidige pagina	Wacht op de huidige pagina	Wait for the current page
+ · gedeeltelijk bereik	 · gedeeltelijk bereik	 · partial coverage
+Actuele versie	Actuele versie	Current version
+Actuele versie behouden	Actuele versie behouden	Keep current version
+Apparaattoken ongeldig; pas de serverinstelling aan	Apparaattoken ongeldig; pas de serverinstelling aan	Invalid device token; update the server settings
+Bewaarde lokale versie gebruiken	Bewaarde lokale versie gebruiken	Use saved local version
+Controleer eerst dat de oude server geen wijzigingen meer ontvangt. 	Controleer eerst dat de oude server geen wijzigingen meer ontvangt. 	First check that the old server is no longer receiving changes. 
+Deze server biedt nog geen dataset-identiteit. Werk de server eerst bij.	Deze server biedt nog geen dataset-identiteit. Werk de server eerst bij.	This server does not provide a dataset identity yet. Update the server first.
+Deze server ondersteunt Office-sync nog niet	Deze server ondersteunt Office-sync nog niet	This server does not support Office sync yet
+Er wordt eerst een lokale Office-back-up gemaakt. Bij herstel blijven lokale afwijkingen als conflict bewaard.	Er wordt eerst een lokale Office-back-up gemaakt. Bij herstel blijven lokale afwijkingen als conflict bewaard.	A local Office backup will be created first. After a restore, local differences are kept as conflicts.
+Lokaal bewaard	Lokaal bewaard	Saved locally
+Lokale versie als extra kopie	Lokale versie als extra kopie	Keep local version as an extra copy
+Niet verbonden	Niet verbonden	Not connected
+Push gepauzeerd (achtergrond/scherm uit)	Push gepauzeerd (achtergrond/scherm uit)	Push paused (background/screen off)
+Push verbinden…	Push verbinden…	Connecting push…
+Push verbonden	Push verbonden	Push connected
+Server hersteld of verplaatst: controleer de binding via Eigen server	Server hersteld of verplaatst: controleer de binding via Eigen server	Server restored or moved: review the binding through Your server
+Server ondersteunt push nog niet	Server ondersteunt push nog niet	This server does not support push yet
+Verbinding onderbroken; opnieuw verbinden	Verbinding onderbroken; opnieuw verbinden	Connection interrupted; reconnecting
+opnieuw aanmelden vereist	opnieuw aanmelden vereist	sign in again
+Toegang ingetrokken	Toegang ingetrokken	Access revoked
+toegang ingetrokken	toegang ingetrokken	access revoked
+wacht op volgende poging	wacht op volgende poging	waiting for next attempt
+Bron: %1$s	Bron: %1$s	Source: %1$s
+ · volgende poging %1$s	 · volgende poging %1$s	 · next attempt %1$s
+Dataset: %1$s\nHerstelgeneratie: %2$s\nLokale wijzigingen: %3$d\n	Dataset: %1$s\nHerstelgeneratie: %2$s\nLokale wijzigingen: %3$d\n	Dataset: %1$s\nRestore generation: %2$s\nLocal changes: %3$d\n
+Laatste sync: %1$s\nWachtende wijzigingen: %2$d\nOpen documenten met serverwijzigingen: %3$d\nBewaarde conflicten: %4$d\n%5$s	Laatste sync: %1$s\nWachtende wijzigingen: %2$d\nOpen documenten met serverwijzigingen: %3$d\nBewaarde conflicten: %4$d\n%5$s	Last sync: %1$s\nPending changes: %2$d\nOpen documents with server changes: %3$d\nSaved conflicts: %4$d\n%5$s
+nog niet	nog niet	not yet
+Synchronisatie gepauzeerd: controleer het apparaattoken	Synchronisatie gepauzeerd: controleer het apparaattoken	Sync paused: check the device token
+Geen verbindingsfout	Geen verbindingsfout	No connection error
+Conflicten beheren	Conflicten beheren	Manage conflicts
+Bron wacht op volgende poging	Bron wacht op volgende poging	Source is waiting for the next attempt
+Geen toegang tot deze bron	Geen toegang tot deze bron	No access to this source
+Opnieuw aanmelden bij de bron	Opnieuw aanmelden bij de bron	Sign in to the source again
+Switchboard opnieuw verbinden	Switchboard opnieuw verbinden	Reconnect Switchboard
+Klok %1$s	Klok %1$s	Clock %1$s
+Serverfout %1$s	Serverfout %1$s	Server error %1$s
+Ongeldig serverantwoord: %1$s	Ongeldig serverantwoord: %1$s	Invalid server response: %1$s
+Gebruik HTTPS (HTTP alleen lokaal).	Gebruik HTTPS (HTTP alleen lokaal).	Use HTTPS (HTTP is allowed only locally).
+Gebruik een geldige HTTPS-server	Gebruik een geldige HTTPS-server	Use a valid HTTPS server
+Ongeldige URL	Ongeldige URL	Invalid URL
+Serverinstelling kon niet worden opgeslagen	Serverinstelling kon niet worden opgeslagen	Could not save server settings
+%1$s bijwerken… (%2$s)	%1$s bijwerken… (%2$s)	Updating %1$s… (%2$s)
+Native library niet beschikbaar: %1$s	Native library niet beschikbaar: %1$s	Native library unavailable: %1$s
+Opslagfout	Opslagfout	Storage error
+Event exceeds limit	Gebeurtenis te groot	Event exceeds limit
+Event stream ended	Gebeurtenisverbinding verbroken	Event stream ended
+Invalid change	Ongeldige wijziging	Invalid change
+Invalid event cursor	Ongeldige gebeurteniscursor	Invalid event cursor
+Invalid event stream	Ongeldige gebeurtenisverbinding	Invalid event stream
+Invalid heartbeat	Ongeldig verbindingssignaal	Invalid heartbeat
+Invalid state	Ongeldige status	Invalid state
+Line exceeds limit	Regel te lang	Line exceeds limit
+Response exceeds limit	Antwoord te groot	Response exceeds limit
+Unknown event type	Onbekend gebeurtenistype	Unknown event type
+[Media]	[Media]	[Media]
+[Peiling]	[Peiling]	[Poll]
+Threads zijn niet beschikbaar voor dit gesprek.	Threads zijn niet beschikbaar voor dit gesprek.	Threads are not available for this conversation.
+Spatie	Spatie	Space
+onbekend	onbekend	unknown
+Screenshot te groot	Screenshot te groot	Screenshot too large
+Geen bewaard feedbackconcept	Geen bewaard feedbackconcept	No saved Feedback draft
+Feedback-protocol 1 vereist; notities blijven in de wachtrij	Feedback-protocol 1 vereist; notities blijven in de wachtrij	Feedback protocol 1 required; notes remain queued
+Feedbackantwoord te groot	Feedbackantwoord te groot	Feedback response too large
+Ongeldig feedbackantwoord	Ongeldig feedbackantwoord	Invalid Feedback response
+Verbindingsgegevens niet beschikbaar	Verbindingsgegevens niet beschikbaar	Credentials unavailable
+Feedbackstatus kon niet worden bewaard	Feedbackstatus kon niet worden bewaard	Cannot persist Feedback retry state
+Ontbrekend of extra feedbackbewijs	Ontbrekend of extra feedbackbewijs	Missing/extra Feedback receipt
+Feedbackbewijs hoort bij een andere actie	Feedbackbewijs hoort bij een andere actie	Wrong Feedback operation receipt
+Uploadbewijs hoort bij een andere feedbackafbeelding	Uploadbewijs hoort bij een andere feedbackafbeelding	Wrong Feedback upload receipt
+Feedbackantwoord: %1$s; actie blijft in de wachtrij	Feedbackantwoord: %1$s; actie blijft in de wachtrij	Feedback receipt: %1$s; queued operation retained
+OK	OK	OK
+English	English	English
+Euro	Euro	Euro
+Allen beantwoorden	Allen beantwoorden	Reply all
+Allen	Allen	Everyone
+Doorsturen	Doorsturen	Forward
+Archiveren	Archiveren	Archive
+Archief	Archief	Archived
+Markeren ★	Markeren ★	Flag ★
+Markering verwijderen	Markering verwijderen	Remove flag
+Verplaatsen naar map…	Verplaatsen naar map…	Move to folder…
+Verplaatsen naar map	Verplaatsen naar map	Move to folder
+Markeer als gelezen	Markeer als gelezen	Mark as read
+Markeer als ongelezen	Markeer als ongelezen	Mark as unread
+Gelezen	Gelezen	Read
+Ongelezen	Ongelezen	Unread
+Selecteren	Selecteren	Select
+Niets selecteren	Niets selecteren	Select none
+Alles / niets selecteren	Alles / niets selecteren	Select all / none
+Selectie uitbreiden	Selectie uitbreiden	Extend selection
+Terug naar lijst	Terug naar lijst	Back to list
+Volgende bericht	Volgende bericht	Next message
+Vorige bericht	Vorige bericht	Previous message
+Volgende / vorige	Volgende / vorige	Next / previous
+Inbox	Inbox	Inbox
+Verzonden	Verzonden	Sent items
+Ga naar Inbox / Archief / Verzonden	Ga naar Inbox / Archief / Verzonden	Go to Inbox / Archived / Sent
+Sneltoetsen	Sneltoetsen	Shortcuts
+Email · sneltoetsen	Email · sneltoetsen	Email · shortcuts
+Van	Van	From
+%1$d geselecteerd	%1$d geselecteerd	%1$d selected
+Zoeken in deze map	Zoeken in deze map	Search this folder
+Onderwerp, afzender of tekst	Onderwerp, afzender of tekst	Subject, sender or text
+Wissen	Wissen	Clear
+Status	Status	Status
+Geen archiefmap voor dit account	Geen archiefmap voor dit account	No archive folder for this account
+Map niet gevonden	Map niet gevonden	Folder not found
+Plakken	Plakken	Paste
+Enter	Enter	Enter
+Geschiedenis	Geschiedenis	History
+Tabs	Tabs	Tabs
+Stop uitvoering	Stop uitvoering	Stop run
+Activiteit	Activiteit	Activity
+Verbinden	Verbinden	Connect
+Nieuwe host	Nieuwe host	New host
+Verbreken	Verbreken	Disconnect
+Publieke sleutel kopiëren	Publieke sleutel kopiëren	Copy public key
+Host	Host	Host
+Hosts	Hosts	Hosts
+Sleutels	Sleutels	Keys
+Terminal	Terminal	Terminal
+Host verwijderen	Host verwijderen	Delete host
+Host bewerken	Host bewerken	Edit host
+Hostsleutel vergeten	Hostsleutel vergeten	Forget host key
+Installeer sleutel op host	Installeer sleutel op host	Install key on host
+Nieuwe sleutel	Nieuwe sleutel	New key
+Sleutel hernoemen	Sleutel hernoemen	Rename key
+Sleutel importeren	Sleutel importeren	Import key
+Sleutel verwijderen	Sleutel verwijderen	Delete key
+Sleutels beheren	Sleutels beheren	Manage keys
+Vastzetten in app-balk	Vastzetten in app-balk	Pin in app bar
+Vastzetten in System	Vastzetten in System	Pin to System
+Vingerafdruk tonen	Vingerafdruk tonen	Show fingerprint
+Vingerafdruk	Vingerafdruk	Fingerprint
+Volgende sessie	Volgende sessie	Next session
+Vorige sessie	Vorige sessie	Previous session
+Stuur Esc	Stuur Esc	Send Esc
+Stuur Ctrl+C	Stuur Ctrl+C	Send Ctrl+C
+Stuur Ctrl+D	Stuur Ctrl+D	Send Ctrl+D
+Stuur Ctrl+Z	Stuur Ctrl+Z	Send Ctrl+Z
+Stuur Tab	Stuur Tab	Send Tab
+Laatst gebruikt	Laatst gebruikt	Last used
+Importeren	Importeren	Import
+Installeren	Installeren	Install
+Kopiëren	Kopiëren	Copy
+Opslaan	Opslaan	Save changes
+Uit bestand…	Uit bestand…	From file…
+Vertrouwen	Vertrouwen	Trust
+Naam	Naam	Name
+Type	Type	Type
+Gewijzigd	Gewijzigd	Modified
+Grootte	Grootte	Size
+Map	Map	Folder
+App	App	App
+SSH-host	SSH-host	SSH host
+Lijstweergave	Lijstweergave	List view
+Rasterweergave	Rasterweergave	Grid view
+Deze snelkoppeling is ongeldig. Verwijder hem en voeg hem opnieuw toe.	Deze snelkoppeling is ongeldig. Verwijder hem en voeg hem opnieuw toe.	This shortcut is invalid. Remove it and add it again.
+Navigatie	Navigatie	Navigation
+%1$d items	%1$d items	%1$d items
+Laden…	Laden…	Loading…
+▴ %1$d eerder (%2$s)	▴ %1$d eerder (%2$s)	▴ %1$d earlier (%2$s)
+▾ %1$d later (%2$s)	▾ %1$d later (%2$s)	▾ %1$d later (%2$s)
+%1$d eerder, %2$d later	%1$d eerder, %2$d later	%1$d earlier, %2$d later
+Wissel weergave	Wissel weergave	Switch view
+(onbekend)	(onbekend)	(unknown)
+Aanmelden	Aanmelden	Authentication
+Alinea	Alinea	Paragraph
+Beheren	Beheren	Manage
+Cel	Cel	Cell
+Contextchat	Contextchat	Context chat
+Dupliceren	Dupliceren	Duplicate
+Gebruiker	Gebruiker	User
+Gegevens	Gegevens	Data
+Herhaal wachtwoordzin	Herhaal wachtwoordzin	Repeat passphrase
+Invoegen	Invoegen	Insert
+Kiezen	Kiezen	Choose
+Kleuren	Kleuren	Colours
+Kleurenschema	Kleurenschema	Colour scheme
+Kleurenschema bewerken	Kleurenschema bewerken	Edit colour scheme
+Kleurenschema importeren	Kleurenschema importeren	Import colour scheme
+Kleurenschema kiezen	Kleurenschema kiezen	Choose colour scheme
+Kleurenschema's	Kleurenschema's	Colour schemes
+Kleurenschema's beheren	Kleurenschema's beheren	Manage colour schemes
+Lettergrootte als standaard	Lettergrootte als standaard	Font size as default
+Opmaak	Opmaak	Format
+Poort	Poort	Port
+Privésleutel (plakken)	Privésleutel (plakken)	Private key (paste)
+Sleutel	Sleutel	Key
+Startcommando	Startcommando	Startup command
+Toepassen	Toepassen	Apply
+Toepassen op	Toepassen op	Apply to
+Volledig scherm	Volledig scherm	Full screen
+Wachtwoord	Wachtwoord	Password
+Wachtwoordzin (indien versleuteld)	Wachtwoordzin (indien versleuteld)	Passphrase (if encrypted)
+Wachtwoordzin (optioneel)	Wachtwoordzin (optioneel)	Passphrase (optional)
+Werkbalken	Werkbalken	Toolbars
+iTerm2 (.itermcolors), Windows Terminal (JSON) of Xresources/base16	iTerm2 (.itermcolors), Windows Terminal (JSON) of Xresources/base16	iTerm2 (.itermcolors), Windows Terminal (JSON) or Xresources/base16
+Automatisch	Automatisch	Automatic
+Formulehulp	Formulehulp	Formula help
+Functie zoeken	Functie zoeken	Search functions
+Functies	Functies	Functions
+Percentage	Percentage	Percentage
+Twee decimalen	Twee decimalen	Two decimals
+Nieuwe sessie naar deze host	Nieuwe sessie naar deze host	New session to this host
+Mijnenveger	Mijnenveger	Minesweeper
+Spel	Spel	Game
+Nieuw spel	Nieuw spel	New game
+Niveau	Niveau	Level
+Beste tijden	Beste tijden	Best times
+Vlag-modus	Vlag-modus	Flag mode
+Onthullen	Onthullen	Reveal
+Vlag plaatsen	Vlag plaatsen	Place flag
+Rondom openen	Rondom openen	Open around
+Vraagtekens	Vraagtekens	Question marks
+Beginner	Beginner	Beginner
+Gemiddeld	Gemiddeld	Intermediate
+Expert	Expert	Expert
+Aangepast…	Aangepast…	Custom…
+Aangepast niveau	Aangepast niveau	Custom level
+Tijd	Tijd	Time
+Mijnen	Mijnen	Mines
+Vlaggen	Vlaggen	Flags
+Breedte	Breedte	Width
+Hoogte	Hoogte	Height
+Beste tijden wissen	Beste tijden wissen	Clear best times
+Global Alt	Global Alt	Global Alt
+Kolombreedte…	Kolombreedte…	Column width…
+Kolombreedte	Kolombreedte	Column width
+Kolombreedte (40–600)	Kolombreedte (40–600)	Column width (40–600)
+Gebruik een waarde van 40 t/m 600	Gebruik een waarde van 40 t/m 600	Use a value from 40 to 600
+HTML importeren…	HTML importeren…	Import HTML…
+HTML exporteren…	HTML exporteren…	Export HTML…
+Niet alle HTML-opmaak wordt ondersteund	Niet alle HTML-opmaak wordt ondersteund	Not all HTML formatting is supported
+De tekst wordt geïmporteerd; sommige opmaak of onderdelen kunnen ontbreken.	De tekst wordt geïmporteerd; sommige opmaak of onderdelen kunnen ontbreken.	Text will be imported; some formatting or content may be missing.
+Niet alle opmaak wordt ondersteund	Niet alle opmaak wordt ondersteund	Not all formatting is supported
+Sommige opmaak kan in HTML veranderen of ontbreken.	Sommige opmaak kan in HTML veranderen of ontbreken.	Some formatting may change or be missing in HTML.
+Exporteren	Exporteren	Export
+HTML importeren is mislukt.	HTML importeren is mislukt.	HTML import failed.
+HTML exporteren is mislukt; controleer het doelbestand.	HTML exporteren is mislukt; controleer het doelbestand.	HTML export failed; check the destination file.
+Bestandskiezer openen is mislukt.	Bestandskiezer openen is mislukt.	Could not open the file picker.
+Markdown importeren…	Markdown importeren…	Import Markdown…
+Markdown exporteren…	Markdown exporteren…	Export Markdown…
+Niet alle Markdown-opmaak wordt ondersteund	Niet alle Markdown-opmaak wordt ondersteund	Not all Markdown formatting is supported
+Markdown importeren is mislukt.	Markdown importeren is mislukt.	Markdown import failed.
+Markdown exporteren is mislukt.	Markdown exporteren is mislukt.	Markdown export failed.
+Sommige opmaak kan in Markdown veranderen of ontbreken.	Sommige opmaak kan in Markdown veranderen of ontbreken.	Some formatting may change or be missing in Markdown.
+PDF exporteren…	PDF exporteren…	Export PDF…
+PDF exporteren is mislukt; controleer het doelbestand.	PDF exporteren is mislukt; controleer het doelbestand.	PDF export failed; check the destination file.
+Excel exporteren…	Excel exporteren…	Export Excel…
+Excel exporteren is mislukt; controleer het doelbestand.	Excel exporteren is mislukt; controleer het doelbestand.	Excel export failed; check the destination file.
+Afspraak in actuele agenda houden	Afspraak in actuele agenda houden	Keep appointment in current agenda
+Afspraak in lokaal gekozen agenda plaatsen	Afspraak in lokaal gekozen agenda plaatsen	Move appointment to locally chosen agenda
+Kies in welke agenda de afspraak moet staan	Kies in welke agenda de afspraak moet staan	Choose which agenda contains the appointment
+De gekozen agenda bestaat niet meer	De gekozen agenda bestaat niet meer	The selected agenda no longer exists
