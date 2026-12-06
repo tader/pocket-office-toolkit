@@ -278,4 +278,11 @@ class NativeUiTest {
   assertEquals(taller.minimumHeight,second.getChildAt(0).layoutParams.height)
  }
 
+ @Test fun temporaryContentFocusRestoresChromeWithoutChangingPreferences(){
+  val field=EditText(activity).apply{setText("retained")};val content=LinearLayout(activity).apply{addView(NativeToolbar.row(activity,emptyList()));addView(field)};val shell=open(content=content)
+  assertTrue(shell.topVisible());assertTrue(shell.rightVisible());shell.focusContent(true);assertEquals(View.GONE,shell.getChildAt(0).visibility)
+  assertTrue(shell.topVisible());assertTrue(shell.rightVisible());assertEquals("retained",field.text.toString())
+  shell.focusContent(false);assertEquals(View.VISIBLE,shell.getChildAt(0).visibility);assertEquals("retained",field.text.toString())
+ }
+
 }

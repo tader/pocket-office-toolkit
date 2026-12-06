@@ -44,6 +44,8 @@ class EpocShell(context:Context,val app:String,content:View,rail:LinearLayout,va
  fun topVisible()=hasTop()&&prefs.getBoolean("$name.top",true)
  fun toggleRight(){prefs.edit().putBoolean("$name.right",!rightVisible()).apply();update()}
  fun toggleTop(){if(hasTop()){prefs.edit().putBoolean("$name.top",!topVisible()).apply();update()}}
+ private var contentFocused=false
+ fun focusContent(value:Boolean){if(contentFocused==value)return;contentFocused=value;update()}
  private var immersive=false
  fun isImmersive()=immersive
  /** Session fullscreen: hides the top bar, the rail and the Android status/navigation bars. Not persisted and
@@ -62,10 +64,10 @@ class EpocShell(context:Context,val app:String,content:View,rail:LinearLayout,va
   if(hidden){if(android.os.Build.VERSION.SDK_INT>=35&&stage!=null)NativeSafeArea.apply(stage,0,0,0,0)}
   decor.requestApplyInsets();stage?.requestApplyInsets();decor.requestLayout()
  }
- override fun onDetachedFromWindow(){if(immersive){immersive=false;systemBars(false);update()};super.onDetachedFromWindow()}
+ override fun onDetachedFromWindow(){val focused=contentFocused;contentFocused=false;if(immersive){immersive=false;systemBars(false);update()}else if(focused)update();super.onDetachedFromWindow()}
  override fun onWindowVisibilityChanged(v:Int){super.onWindowVisibilityChanged(v);if(v!=VISIBLE&&immersive)setImmersive(false)}
  fun update(){
-  val r=rightVisible()&&!immersive;val t=topVisible()&&!immersive;column.visibility=if(r)VISIBLE else GONE
+  val r=rightVisible()&&!immersive&&!contentFocused;val t=topVisible()&&!immersive&&!contentFocused;column.visibility=if(r)VISIBLE else GONE
   (title.parent as? ViewGroup)?.removeView(title)
   if(t){top.visibility=VISIBLE;top.addView(title,LayoutParams(0,-1,1f));title.visibility=VISIBLE}
   else{top.visibility=GONE;if(r)column.addView(title,0,LayoutParams(-1,dp(36)))}
