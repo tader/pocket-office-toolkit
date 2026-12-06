@@ -27,10 +27,11 @@ class EpocShell(context:Context,val app:String,content:View,rail:LinearLayout,va
   UiStyle.bindSurface(this);UiStyle.bindTree(content)
   fun find(v:View):View?{if(v.tag==TOP_TOOLBAR||v.tag is TopToolbar)return v;if(v is ViewGroup)for(i in 0 until v.childCount)find(v.getChildAt(i))?.let{return it};return null}
   toolbar=find(content);toolbar?.let{(it.parent as ViewGroup).removeView(it)};rail.removeView(title)
-  top.addView(FrameLayout(context),LayoutParams(0,dp(36),8f));top.addView(title,LayoutParams(0,dp(36),1f));toolbar?.let{val holder=top.getChildAt(0) as FrameLayout;holder.addView(it,FrameLayout.LayoutParams(-1,-1));horizontalScroller(it)?.let{h->holder.addView(OverflowFade(context,h){UiStyle.current().surface},FrameLayout.LayoutParams(dp(24),-1,android.view.Gravity.END))}}
+  val toolbarHeight=maxOf(dp(36),toolbar?.minimumHeight?:0)
+  top.addView(FrameLayout(context),LayoutParams(0,toolbarHeight,8f));top.addView(title,LayoutParams(0,dp(36),1f));toolbar?.let{val holder=top.getChildAt(0) as FrameLayout;holder.addView(it,FrameLayout.LayoutParams(-1,-1));horizontalScroller(it)?.let{h->holder.addView(OverflowFade(context,h){UiStyle.current().surface},FrameLayout.LayoutParams(dp(24),-1,android.view.Gravity.END))}}
   top.setWillNotDraw(false)
   top.addOnLayoutChangeListener{_,_,_,_,_,_,_,_,_->top.invalidate()}
-  addView(top,LayoutParams(-1,dp(36)));body.addView(content,LayoutParams(0,-1,8f));body.addView(rail,LayoutParams(0,-1,1f));addView(body,LayoutParams(-1,0,1f));update()
+  addView(top,LayoutParams(-1,toolbarHeight));body.addView(content,LayoutParams(0,-1,8f));body.addView(rail,LayoutParams(0,-1,1f));addView(body,LayoutParams(-1,0,1f));update()
  }
  internal fun activeCommandViews():List<View> = listOf(this)+activeCommandViews(contentView)+(toolbar?.let{activeCommandViews(it,chromeRoot=true)}?:emptyList())
  fun statusText():CharSequence {
@@ -43,6 +44,8 @@ class EpocShell(context:Context,val app:String,content:View,rail:LinearLayout,va
  fun topVisible()=hasTop()&&prefs.getBoolean("$name.top",true)
  fun toggleRight(){prefs.edit().putBoolean("$name.right",!rightVisible()).apply();update()}
  fun toggleTop(){if(hasTop()){prefs.edit().putBoolean("$name.top",!topVisible()).apply();update()}}
+ private var contentFocused=false
+ fun focusContent(value:Boolean){if(contentFocused==value)return;contentFocused=value;update()}
  private var immersive=false
  fun isImmersive()=immersive
  /** Session fullscreen: hides the top bar, the rail and the Android status/navigation bars. Not persisted and
@@ -61,10 +64,10 @@ class EpocShell(context:Context,val app:String,content:View,rail:LinearLayout,va
   if(hidden){if(android.os.Build.VERSION.SDK_INT>=35&&stage!=null)NativeSafeArea.apply(stage,0,0,0,0)}
   decor.requestApplyInsets();stage?.requestApplyInsets();decor.requestLayout()
  }
- override fun onDetachedFromWindow(){if(immersive){immersive=false;systemBars(false);update()};super.onDetachedFromWindow()}
+ override fun onDetachedFromWindow(){val focused=contentFocused;contentFocused=false;if(immersive){immersive=false;systemBars(false);update()}else if(focused)update();super.onDetachedFromWindow()}
  override fun onWindowVisibilityChanged(v:Int){super.onWindowVisibilityChanged(v);if(v!=VISIBLE&&immersive)setImmersive(false)}
  fun update(){
-  val r=rightVisible()&&!immersive;val t=topVisible()&&!immersive;column.visibility=if(r)VISIBLE else GONE
+  val r=rightVisible()&&!immersive&&!contentFocused;val t=topVisible()&&!immersive&&!contentFocused;column.visibility=if(r)VISIBLE else GONE
   (title.parent as? ViewGroup)?.removeView(title)
   if(t){top.visibility=VISIBLE;top.addView(title,LayoutParams(0,-1,1f));title.visibility=VISIBLE}
   else{top.visibility=GONE;if(r)column.addView(title,0,LayoutParams(-1,dp(36)))}
