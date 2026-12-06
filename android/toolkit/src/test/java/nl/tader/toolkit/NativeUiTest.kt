@@ -268,4 +268,14 @@ class NativeUiTest {
   assertEquals(listOf("New file","New folder"),buttons.map{it.text.toString()});Ui.setLanguage(activity,"nl");assertEquals(listOf("Nieuw bestand","Nieuwe map"),buttons.map{it.text.toString()});assertEquals(listOf("Nieuw bestand","Nieuwe map"),buttons.map{it.contentDescription.toString()})
  }
 
+ @Test fun shellRespectsToolbarMinimumHeightAndKeepsDefaultCompact(){
+  val density=activity.resources.displayMetrics.density
+  val normal=NativeToolbar.row(activity,emptyList())
+  val first=open(content=LinearLayout(activity).apply{addView(normal)})
+  assertEquals((36*density+.5f).toInt(),first.getChildAt(0).layoutParams.height)
+  val taller=NativeToolbar.row(activity,emptyList()).apply{minimumHeight=(48*density+.5f).toInt()}
+  val second=open(content=LinearLayout(activity).apply{addView(taller)})
+  assertEquals(taller.minimumHeight,second.getChildAt(0).layoutParams.height)
+ }
+
 }
