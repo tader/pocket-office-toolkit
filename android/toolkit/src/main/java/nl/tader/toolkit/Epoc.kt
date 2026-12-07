@@ -457,6 +457,7 @@ private class SquareClock(context:android.content.Context):FrameLayout(context){
  override fun onMeasure(widthSpec:Int,heightSpec:Int){val side=MeasureSpec.getSize(widthSpec);super.onMeasure(MeasureSpec.makeMeasureSpec(side,MeasureSpec.EXACTLY),MeasureSpec.makeMeasureSpec(side,MeasureSpec.EXACTLY))}
 }
 internal const val RAIL_SPACER="rail-spacer"
+internal const val RAIL_CLOCK="rail-clock"
 fun EpocHost.shell(name:String,content:View,options:List<EpocCommand>,statusProvider:EpocStatusProvider?=null):View {
  fun dp(n:Int)=(n*activity.resources.displayMetrics.density+.5f).toInt()
  fun railLines(top:Boolean=false,first:Boolean=false,interactive:Boolean=false,bottom:Boolean=false,topWhen:()->Boolean={true})=object:android.graphics.drawable.Drawable(){
@@ -500,11 +501,11 @@ fun EpocHost.shell(name:String,content:View,options:List<EpocCommand>,statusProv
    UiStyle.watch(this,"rail-command"){update()};Ui.watch(this,"rail-label"){update()};rail.bindCommand{update()}
    setOnClickListener{val command=current();if(command.available()){(activity as?EpocActivity)?.recordCommand(command);command.invokeCurrent()};NativeToolbar.refresh(rail)}
   }
-  rail.addView(button,LinearLayout.LayoutParams(-1,dp(64)))
+  rail.addCommand(button)
  }
  val spacer=View(activity).apply{tag=RAIL_SPACER};rail.addView(spacer,LinearLayout.LayoutParams(-1,0,1f))
  // Keep the vertical rail boundary, without a horizontal line above the clock.
- rail.addView(SquareClock(activity).apply{background=railLines()},LinearLayout.LayoutParams(-1,-2))
+ rail.addView(SquareClock(activity).apply{tag=RAIL_CLOCK;background=railLines()},LinearLayout.LayoutParams(-1,-2))
  UiStyle.bindTree(rail)
  return EpocShell(activity,name,if(name=="Agenda")ContentZoom(activity,name,content)else content,rail,options,statusProvider)
 }

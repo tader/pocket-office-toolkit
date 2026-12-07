@@ -169,7 +169,22 @@ class NativeUiTest {
   assertTrue(buttons[1].tooltipText.toString().startsWith("Find"))
   assertTrue(buttons.any{it.text.toString()=="New file"})
   val title=all(shell).filterIsInstance<TextView>().first{it.text.toString()=="Word"};UiStyle.set(activity,"dark");assertEquals(android.graphics.Typeface.BOLD,title.typeface.style);UiStyle.set(activity,"light");assertEquals(android.graphics.Typeface.BOLD,title.typeface.style)
-  rail.measure(View.MeasureSpec.makeMeasureSpec(120,View.MeasureSpec.EXACTLY),View.MeasureSpec.makeMeasureSpec(220,View.MeasureSpec.EXACTLY));assertTrue(buttons.sumOf{it.measuredHeight}<=220-(36*d+.5f).toInt())
+  rail.measure(View.MeasureSpec.makeMeasureSpec(120,View.MeasureSpec.EXACTLY),View.MeasureSpec.makeMeasureSpec(220,View.MeasureSpec.EXACTLY));assertTrue(buttons.all{it.measuredHeight>=(52*d+.5f).toInt()});assertTrue(rail.findViewWithTag<View>("rail-actions").measuredHeight<=220);assertEquals(View.GONE,rail.findViewWithTag<View>(RAIL_CLOCK).visibility)
+ }
+ @Test fun enlargedShortRailKeepsFullButtonHeightAndScrollsLastActionIntoReach(){
+  val configuration=android.content.res.Configuration(activity.resources.configuration).apply{fontScale=1.3f}
+  activity.resources.updateConfiguration(configuration,activity.resources.displayMetrics)
+  var fired=0
+  val labels=listOf("Gesprekken","Nieuw gesprek","Zoeken","Plakken")
+  val shell=open(name="Chat",rail=labels.mapIndexed{i,label->EpocCommand(label,id="fixture.rail.$i"){fired=i+1}})
+  val rail=all(shell).filterIsInstance<CommandRail>().single();val d=activity.resources.displayMetrics.density
+  val w=(80*d).toInt();val h=(252*d).toInt()
+  rail.measure(View.MeasureSpec.makeMeasureSpec(w,View.MeasureSpec.EXACTLY),View.MeasureSpec.makeMeasureSpec(h,View.MeasureSpec.EXACTLY));rail.layout(0,0,w,h)
+  val buttons=all(rail).filterIsInstance<Button>();assertEquals(4,buttons.size)
+  assertEquals(View.GONE,rail.findViewWithTag<View>(RAIL_CLOCK).visibility)
+  buttons.forEach{assertTrue(it.measuredHeight>=(64*d).toInt());assertTrue(it.measuredHeight>=it.compoundDrawables[1].bounds.height()+it.compoundDrawablePadding+it.paddingTop+it.paddingBottom+(it.layout?.height?:0));assertTrue(it.contentDescription.isNotEmpty())}
+  val scroll=rail.findViewWithTag<ScrollView>("rail-actions");assertTrue(scroll.getChildAt(0).height>scroll.height)
+  scroll.fullScroll(View.FOCUS_DOWN);idle();buttons.last().performClick();assertEquals(4,fired)
  }
  /** Every rail button has a bottom hairline; the clock has no horizontal separator.
   *  Checked with 1, 3 and 4 buttons in all three styles. */

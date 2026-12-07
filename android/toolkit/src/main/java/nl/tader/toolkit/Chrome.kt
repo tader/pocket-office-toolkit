@@ -95,25 +95,32 @@ internal class OverflowFade(context:Context,private val scroll:HorizontalScrollV
 internal object NativeSafeArea {
  fun apply(view:View,left:Int,top:Int,right:Int,bottom:Int){if(view.paddingLeft!=left||view.paddingTop!=top||view.paddingRight!=right||view.paddingBottom!=bottom)view.setPadding(left,top,right,bottom)}
 }
-/** Keep commands compact, with flexible blank space above the square clock. */
+/** Preserve label and touch height; short windows surrender the clock and scroll commands. */
 internal class CommandRail(context:Context):LinearLayout(context){
  private val bindings=mutableListOf<()->Unit>()
+ private val actions=LinearLayout(context).apply{orientation=VERTICAL}
+ private val scroller=ScrollView(context).apply{tag="rail-actions";isFillViewport=false;isScrollbarFadingEnabled=false;addView(actions,FrameLayout.LayoutParams(-1,-2))}
+ internal fun addCommand(button:Button){if(scroller.parent==null)addView(scroller,LayoutParams(-1,-2));actions.addView(button,LayoutParams(-1,-2))}
  internal fun bindCommand(update:()->Unit){bindings+=update}
  override fun dispatchDraw(canvas:android.graphics.Canvas){bindings.toList().forEach{it()};super.dispatchDraw(canvas)}
  init{orientation=VERTICAL}
  override fun onMeasure(widthSpec:Int,heightSpec:Int){
-  val buttons=(0 until childCount).map{getChildAt(it)}.filterIsInstance<Button>().filter{it.visibility!=GONE}
+  val width=MeasureSpec.getSize(widthSpec)
+  val buttons=(0 until actions.childCount).map{actions.getChildAt(it)}.filterIsInstance<Button>().filter{it.visibility!=GONE}
   val title=(0 until childCount).map{getChildAt(it)}.filterIsInstance<TextView>().filter{it !is Button&&it.visibility!=GONE}.sumOf{it.layoutParams.height.coerceAtLeast(0)}
-  val clock=MeasureSpec.getSize(widthSpec)
-  val room=(MeasureSpec.getSize(heightSpec)-title-clock).coerceAtLeast(0)
-  // Adaptive height: 52dp floor, 64dp cap. When even the floor does not fit, the clock yields first.
-  val d=resources.displayMetrics.density;val n=buttons.size.coerceAtLeast(1)
-  val floor=minOf((52*d+.5f).toInt(),(MeasureSpec.getSize(heightSpec)-title).coerceAtLeast(0)/n)
-  val size=(room/n).coerceIn(floor,(64*d+.5f).toInt())
-  buttons.forEach{it.layoutParams.height=size}
+  val density=resources.displayMetrics.density
+  val total=buttons.sumOf{button->
+   button.measure(MeasureSpec.makeMeasureSpec(width,MeasureSpec.EXACTLY),MeasureSpec.makeMeasureSpec(0,MeasureSpec.UNSPECIFIED))
+   maxOf((64*density+.5f).toInt(),button.measuredHeight).also{button.layoutParams.height=it}
+  }
+  val height=MeasureSpec.getSize(heightSpec)
+  val clock=(0 until childCount).map{getChildAt(it)}.firstOrNull{it.tag==RAIL_CLOCK}
+  clock?.visibility=if(title+total+width<=height)VISIBLE else GONE
+  if(scroller.parent===this)scroller.layoutParams.height=minOf(total,(height-title-(if(clock?.visibility==VISIBLE)width else 0)).coerceAtLeast(0))
   super.onMeasure(widthSpec,heightSpec)
  }
 }
+
 internal fun railLabel(label:String):String=when(Ui.commandKey(label).trimEnd('…','.',' ')){
  "Nieuw bestand"->Ui.text("Nieuw bestand")
  "Nieuwe map"->Ui.text("Nieuwe map")
