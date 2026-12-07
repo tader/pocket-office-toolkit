@@ -18,7 +18,7 @@ class EpocShell(context:Context,val app:String,content:View,rail:LinearLayout,va
  private val name=app
  private fun dp(n:Int)=(n*resources.displayMetrics.density+.5f).toInt()
  private val separator=android.graphics.Paint()
- override fun dispatchDraw(c:android.graphics.Canvas){super.dispatchDraw(c);if(immersive)return;separator.color=UiStyle.current().border;if(topVisible())c.drawRect(0f,(top.bottom-dp(1)).toFloat(),width.toFloat(),top.bottom.toFloat(),separator)else if(rightVisible())c.drawRect(column.left.toFloat(),(body.top+title.bottom-dp(1)).toFloat(),width.toFloat(),(body.top+title.bottom).toFloat(),separator)}
+ override fun dispatchDraw(c:android.graphics.Canvas){super.dispatchDraw(c);if(immersive)return;separator.color=UiStyle.current().border;if(top.visibility==VISIBLE)c.drawRect(0f,(top.bottom-dp(1)).toFloat(),width.toFloat(),top.bottom.toFloat(),separator)else if(column.visibility==VISIBLE)c.drawRect(column.left.toFloat(),(body.top+title.bottom-dp(1)).toFloat(),width.toFloat(),(body.top+title.bottom).toFloat(),separator)}
  init{
   orientation=VERTICAL
   // Chrome controls remain touchable, while keyboard focus stays in the workspace.
