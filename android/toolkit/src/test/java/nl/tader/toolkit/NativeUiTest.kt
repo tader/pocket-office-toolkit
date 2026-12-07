@@ -284,5 +284,13 @@ class NativeUiTest {
   assertTrue(shell.topVisible());assertTrue(shell.rightVisible());assertEquals("retained",field.text.toString())
   shell.focusContent(false);assertEquals(View.VISIBLE,shell.getChildAt(0).visibility);assertEquals("retained",field.text.toString())
  }
+ @Test fun hiddenChromeDoesNotPaintItsOldSeparatorThroughTheConversation(){
+  class Rects:android.graphics.Canvas(){val rects=mutableListOf<Pair<android.graphics.RectF,Int>>();override fun drawRect(l:Float,t:Float,r:Float,b:Float,p:android.graphics.Paint){rects+=android.graphics.RectF(l,t,r,b) to p.color}}
+  val shell=open(content=LinearLayout(activity).apply{addView(NativeToolbar.row(activity,emptyList()))})
+  fun layout(){shell.measure(View.MeasureSpec.makeMeasureSpec(960,View.MeasureSpec.EXACTLY),View.MeasureSpec.makeMeasureSpec(480,View.MeasureSpec.EXACTLY));shell.layout(0,0,960,480)}
+  fun hairline():Boolean{val canvas=Rects();EpocShell::class.java.getDeclaredMethod("dispatchDraw",android.graphics.Canvas::class.java).apply{isAccessible=true}.invoke(shell,canvas);return canvas.rects.any{(rect,color)->color==UiStyle.current().border&&rect.width()==shell.width.toFloat()&&rect.height()<=activity.resources.displayMetrics.density+1}}
+  layout();assertTrue(hairline());shell.focusContent(true);layout();assertFalse(hairline());assertTrue(shell.topVisible());assertTrue(shell.rightVisible())
+  shell.focusContent(false);layout();assertTrue(hairline())
+ }
 
 }
